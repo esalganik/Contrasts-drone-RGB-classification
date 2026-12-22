@@ -6,17 +6,17 @@ The dataset provides RGB imagery and classifications (ice, melt ponds, open wate
 
 ## Examples
 
-**Floe 1 — Ice stations 1a–1c**
+### Floe 1 — Ice stations 1a–1c
 
-![Floe 1 RGB and surface classifications](figures/A08_Floe1_ABC_optical_classification.png)
+![Floe 1 RGB and classifications](output/A08_optical_classification/A08_Floe1_ABC_optical_classification.png)
 
-**Floe 2 — Ice stations 2a–2d**
+### Floe 2 — Ice stations 2a–2d
 
-![Floe 2 RGB and surface classifications](figures/A08_Floe2_ABCD_optical_classification.png)
+![Floe 2 RGB and classifications](output/A08_optical_classification/A08_Floe2_ABCD_optical_classification.png)
 
-**Floe 3 — Ice stations 3a–3d**
+### Floe 3 — Ice stations 3a–3d
 
-![Floe 3 RGB and surface classifications](figures/A08_Floe3_ABCD_optical_classification.png)
+![Floe 3 RGB and classifications](output/A08_optical_classification/A08_Floe3_ABCD_optical_classification.png)
 
 ## Data and outputs
 
